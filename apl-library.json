@@ -1,20 +1,20 @@
 {
-  "name": "wechatpy",
-  "package": "wechatpy",
-  "version": "1.0.0",
-  "title": "مكتبة wechatpy — مكتبة wechatpy للغة APL للغة APL",
-  "description": "مكتبة wechatpy للغة APL. كلمات عربية للغة APL تلف حزمة wechatpy.",
-  "entry": "wechatpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wechatpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wechatpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wechatpy"
+ "name": "wechatpy",
+ "package": "wechatpy",
+ "version": "1.0.0",
+ "title": "مكتبة wechatpy للغة APL",
+ "description": "مكتبة wechatpy للغة APL. كلمات عربية للغة APL تلف حزمة wechatpy.",
+ "entry": "wechatpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wechatpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wechatpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wechatpy"
 }
